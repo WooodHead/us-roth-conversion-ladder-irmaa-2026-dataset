@@ -1,0 +1,348 @@
+{
+  "dataset": "IRS 2026 Federal Income Tax Brackets, Standard Deductions & LTCG Thresholds",
+  "tax_year": 2026,
+  "source_engine": "https://rothladder.windseed.app/brackets",
+  "note": "Calculator engine uses conservative baseline standard deductions ($15,750 Single / $31,500 MFJ / $23,625 HoH) with IRS IR-2025-103 statutory figures ($16,100 / $32,200 / $24,150) also provided for Form 1040 filing reconciliation.",
+  "standard_deductions": {
+    "single": {
+      "base_under_65_usd": 15750,
+      "age_65_plus_addon_per_person_usd": 2050,
+      "total_age_65_plus_usd": 17800,
+      "irs_ir_2025_103_base_usd": 16100
+    },
+    "mfj": {
+      "base_under_65_usd": 31500,
+      "age_65_plus_addon_per_person_usd": 1650,
+      "total_age_65_plus_usd": 34800,
+      "irs_ir_2025_103_base_usd": 32200
+    },
+    "hoh": {
+      "base_under_65_usd": 23625,
+      "age_65_plus_addon_per_person_usd": 2050,
+      "total_age_65_plus_usd": 25675,
+      "irs_ir_2025_103_base_usd": 24150
+    }
+  },
+  "ordinary_brackets": [
+    {
+      "tax_year": 2026,
+      "filing_status": "single",
+      "rate_pct": 10,
+      "taxable_min_usd": 0,
+      "taxable_max_usd": 12400,
+      "std_deduction_under65_usd": 15750,
+      "std_deduction_age65plus_usd": 17800,
+      "gross_ceiling_under65_usd": 28150,
+      "gross_ceiling_age65plus_usd": 30200,
+      "irs_ir_2025_103_std_deduction_usd": 16100
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "single",
+      "rate_pct": 12,
+      "taxable_min_usd": 12400,
+      "taxable_max_usd": 50400,
+      "std_deduction_under65_usd": 15750,
+      "std_deduction_age65plus_usd": 17800,
+      "gross_ceiling_under65_usd": 66150,
+      "gross_ceiling_age65plus_usd": 68200,
+      "irs_ir_2025_103_std_deduction_usd": 16100
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "single",
+      "rate_pct": 22,
+      "taxable_min_usd": 50400,
+      "taxable_max_usd": 105700,
+      "std_deduction_under65_usd": 15750,
+      "std_deduction_age65plus_usd": 17800,
+      "gross_ceiling_under65_usd": 121450,
+      "gross_ceiling_age65plus_usd": 123500,
+      "irs_ir_2025_103_std_deduction_usd": 16100
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "single",
+      "rate_pct": 24,
+      "taxable_min_usd": 105700,
+      "taxable_max_usd": 201775,
+      "std_deduction_under65_usd": 15750,
+      "std_deduction_age65plus_usd": 17800,
+      "gross_ceiling_under65_usd": 217525,
+      "gross_ceiling_age65plus_usd": 219575,
+      "irs_ir_2025_103_std_deduction_usd": 16100
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "single",
+      "rate_pct": 32,
+      "taxable_min_usd": 201775,
+      "taxable_max_usd": 256225,
+      "std_deduction_under65_usd": 15750,
+      "std_deduction_age65plus_usd": 17800,
+      "gross_ceiling_under65_usd": 271975,
+      "gross_ceiling_age65plus_usd": 274025,
+      "irs_ir_2025_103_std_deduction_usd": 16100
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "single",
+      "rate_pct": 35,
+      "taxable_min_usd": 256225,
+      "taxable_max_usd": 640600,
+      "std_deduction_under65_usd": 15750,
+      "std_deduction_age65plus_usd": 17800,
+      "gross_ceiling_under65_usd": 656350,
+      "gross_ceiling_age65plus_usd": 658400,
+      "irs_ir_2025_103_std_deduction_usd": 16100
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "single",
+      "rate_pct": 37,
+      "taxable_min_usd": 640600,
+      "taxable_max_usd": null,
+      "std_deduction_under65_usd": 15750,
+      "std_deduction_age65plus_usd": 17800,
+      "gross_ceiling_under65_usd": null,
+      "gross_ceiling_age65plus_usd": null,
+      "irs_ir_2025_103_std_deduction_usd": 16100
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "mfj",
+      "rate_pct": 10,
+      "taxable_min_usd": 0,
+      "taxable_max_usd": 24800,
+      "std_deduction_under65_usd": 31500,
+      "std_deduction_age65plus_usd": 34800,
+      "gross_ceiling_under65_usd": 56300,
+      "gross_ceiling_age65plus_usd": 59600,
+      "irs_ir_2025_103_std_deduction_usd": 32200
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "mfj",
+      "rate_pct": 12,
+      "taxable_min_usd": 24800,
+      "taxable_max_usd": 100800,
+      "std_deduction_under65_usd": 31500,
+      "std_deduction_age65plus_usd": 34800,
+      "gross_ceiling_under65_usd": 132300,
+      "gross_ceiling_age65plus_usd": 135600,
+      "irs_ir_2025_103_std_deduction_usd": 32200
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "mfj",
+      "rate_pct": 22,
+      "taxable_min_usd": 100800,
+      "taxable_max_usd": 211400,
+      "std_deduction_under65_usd": 31500,
+      "std_deduction_age65plus_usd": 34800,
+      "gross_ceiling_under65_usd": 242900,
+      "gross_ceiling_age65plus_usd": 246200,
+      "irs_ir_2025_103_std_deduction_usd": 32200
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "mfj",
+      "rate_pct": 24,
+      "taxable_min_usd": 211400,
+      "taxable_max_usd": 403550,
+      "std_deduction_under65_usd": 31500,
+      "std_deduction_age65plus_usd": 34800,
+      "gross_ceiling_under65_usd": 435050,
+      "gross_ceiling_age65plus_usd": 438350,
+      "irs_ir_2025_103_std_deduction_usd": 32200
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "mfj",
+      "rate_pct": 32,
+      "taxable_min_usd": 403550,
+      "taxable_max_usd": 512450,
+      "std_deduction_under65_usd": 31500,
+      "std_deduction_age65plus_usd": 34800,
+      "gross_ceiling_under65_usd": 543950,
+      "gross_ceiling_age65plus_usd": 547250,
+      "irs_ir_2025_103_std_deduction_usd": 32200
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "mfj",
+      "rate_pct": 35,
+      "taxable_min_usd": 512450,
+      "taxable_max_usd": 768700,
+      "std_deduction_under65_usd": 31500,
+      "std_deduction_age65plus_usd": 34800,
+      "gross_ceiling_under65_usd": 800200,
+      "gross_ceiling_age65plus_usd": 803500,
+      "irs_ir_2025_103_std_deduction_usd": 32200
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "mfj",
+      "rate_pct": 37,
+      "taxable_min_usd": 768700,
+      "taxable_max_usd": null,
+      "std_deduction_under65_usd": 31500,
+      "std_deduction_age65plus_usd": 34800,
+      "gross_ceiling_under65_usd": null,
+      "gross_ceiling_age65plus_usd": null,
+      "irs_ir_2025_103_std_deduction_usd": 32200
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "hoh",
+      "rate_pct": 10,
+      "taxable_min_usd": 0,
+      "taxable_max_usd": 17700,
+      "std_deduction_under65_usd": 23625,
+      "std_deduction_age65plus_usd": 25675,
+      "gross_ceiling_under65_usd": 41325,
+      "gross_ceiling_age65plus_usd": 43375,
+      "irs_ir_2025_103_std_deduction_usd": 24150
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "hoh",
+      "rate_pct": 12,
+      "taxable_min_usd": 17700,
+      "taxable_max_usd": 67450,
+      "std_deduction_under65_usd": 23625,
+      "std_deduction_age65plus_usd": 25675,
+      "gross_ceiling_under65_usd": 91075,
+      "gross_ceiling_age65plus_usd": 93125,
+      "irs_ir_2025_103_std_deduction_usd": 24150
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "hoh",
+      "rate_pct": 22,
+      "taxable_min_usd": 67450,
+      "taxable_max_usd": 105700,
+      "std_deduction_under65_usd": 23625,
+      "std_deduction_age65plus_usd": 25675,
+      "gross_ceiling_under65_usd": 129325,
+      "gross_ceiling_age65plus_usd": 131375,
+      "irs_ir_2025_103_std_deduction_usd": 24150
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "hoh",
+      "rate_pct": 24,
+      "taxable_min_usd": 105700,
+      "taxable_max_usd": 201750,
+      "std_deduction_under65_usd": 23625,
+      "std_deduction_age65plus_usd": 25675,
+      "gross_ceiling_under65_usd": 225375,
+      "gross_ceiling_age65plus_usd": 227425,
+      "irs_ir_2025_103_std_deduction_usd": 24150
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "hoh",
+      "rate_pct": 32,
+      "taxable_min_usd": 201750,
+      "taxable_max_usd": 256200,
+      "std_deduction_under65_usd": 23625,
+      "std_deduction_age65plus_usd": 25675,
+      "gross_ceiling_under65_usd": 279825,
+      "gross_ceiling_age65plus_usd": 281875,
+      "irs_ir_2025_103_std_deduction_usd": 24150
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "hoh",
+      "rate_pct": 35,
+      "taxable_min_usd": 256200,
+      "taxable_max_usd": 640600,
+      "std_deduction_under65_usd": 23625,
+      "std_deduction_age65plus_usd": 25675,
+      "gross_ceiling_under65_usd": 664225,
+      "gross_ceiling_age65plus_usd": 666275,
+      "irs_ir_2025_103_std_deduction_usd": 24150
+    },
+    {
+      "tax_year": 2026,
+      "filing_status": "hoh",
+      "rate_pct": 37,
+      "taxable_min_usd": 640600,
+      "taxable_max_usd": null,
+      "std_deduction_under65_usd": 23625,
+      "std_deduction_age65plus_usd": 25675,
+      "gross_ceiling_under65_usd": null,
+      "gross_ceiling_age65plus_usd": null,
+      "irs_ir_2025_103_std_deduction_usd": 24150
+    }
+  ],
+  "ltcg_brackets": {
+    "single": [
+      {
+        "rate_pct": 0,
+        "taxable_min_usd": 0,
+        "taxable_max_usd": 49450
+      },
+      {
+        "rate_pct": 15,
+        "taxable_min_usd": 49450,
+        "taxable_max_usd": 545500
+      },
+      {
+        "rate_pct": 20,
+        "taxable_min_usd": 545500,
+        "taxable_max_usd": null
+      }
+    ],
+    "mfj": [
+      {
+        "rate_pct": 0,
+        "taxable_min_usd": 0,
+        "taxable_max_usd": 98900
+      },
+      {
+        "rate_pct": 15,
+        "taxable_min_usd": 98900,
+        "taxable_max_usd": 613700
+      },
+      {
+        "rate_pct": 20,
+        "taxable_min_usd": 613700,
+        "taxable_max_usd": null
+      }
+    ],
+    "hoh": [
+      {
+        "rate_pct": 0,
+        "taxable_min_usd": 0,
+        "taxable_max_usd": 66200
+      },
+      {
+        "rate_pct": 15,
+        "taxable_min_usd": 66200,
+        "taxable_max_usd": 579600
+      },
+      {
+        "rate_pct": 20,
+        "taxable_min_usd": 579600,
+        "taxable_max_usd": null
+      }
+    ]
+  },
+  "niit_3_8_pct_magi_thresholds_usd": {
+    "single": 200000,
+    "mfj": 250000,
+    "hoh": 200000
+  },
+  "social_security_provisional_income_thresholds_usd": {
+    "single": {
+      "tier_50_pct": 25000,
+      "tier_85_pct": 34000
+    },
+    "mfj": {
+      "tier_50_pct": 32000,
+      "tier_85_pct": 44000
+    }
+  }
+}

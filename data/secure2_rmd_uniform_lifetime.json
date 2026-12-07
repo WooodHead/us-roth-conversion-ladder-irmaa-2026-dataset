@@ -1,0 +1,238 @@
+{
+  "dataset": "SECURE 2.0 RMD Start Ages & IRS Publication 590-B Uniform Lifetime Table III (Ages 72-100)",
+  "tax_year": 2026,
+  "qcd_annual_limit_2026_usd": 108000,
+  "qcd_minimum_age": 70.5,
+  "source_tool": "https://rothladder.windseed.app/tools/rmd-calculator",
+  "secure2_start_age_cohorts": [
+    {
+      "cohort_id": "born_1950_or_earlier",
+      "birth_year_range": "1950 or earlier",
+      "rmd_start_age": 72,
+      "first_rmd_divisor": 27.4,
+      "first_rmd_pct": 3.65,
+      "statute_note": "Pre-SECURE 2.0 cohorts (age 72 under original SECURE Act; age 70.5 if born before July 1, 1949)."
+    },
+    {
+      "cohort_id": "born_1951_to_1959",
+      "birth_year_range": "1951-1959",
+      "rmd_start_age": 73,
+      "first_rmd_divisor": 26.5,
+      "first_rmd_pct": 3.77,
+      "statute_note": "SECURE 2.0 Section 107 first phase effective starting January 1, 2023."
+    },
+    {
+      "cohort_id": "born_1960_or_later",
+      "birth_year_range": "1960 or later",
+      "rmd_start_age": 75,
+      "first_rmd_divisor": 24.6,
+      "first_rmd_pct": 4.07,
+      "statute_note": "SECURE 2.0 Section 107 second phase effective starting January 1, 2033."
+    }
+  ],
+  "uniform_lifetime_table": [
+    {
+      "age": 72,
+      "irs_uniform_lifetime_divisor": 27.4,
+      "required_distribution_pct": 3.6496,
+      "rmd_per_1m_balance_usd": 36496,
+      "secure2_milestone": "RMD start age for born <=1950"
+    },
+    {
+      "age": 73,
+      "irs_uniform_lifetime_divisor": 26.5,
+      "required_distribution_pct": 3.7736,
+      "rmd_per_1m_balance_usd": 37736,
+      "secure2_milestone": "RMD start age for born 1951-1959 (SECURE 2.0)"
+    },
+    {
+      "age": 74,
+      "irs_uniform_lifetime_divisor": 25.5,
+      "required_distribution_pct": 3.9216,
+      "rmd_per_1m_balance_usd": 39216,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 75,
+      "irs_uniform_lifetime_divisor": 24.6,
+      "required_distribution_pct": 4.065,
+      "rmd_per_1m_balance_usd": 40650,
+      "secure2_milestone": "RMD start age for born 1960+ (SECURE 2.0)"
+    },
+    {
+      "age": 76,
+      "irs_uniform_lifetime_divisor": 23.7,
+      "required_distribution_pct": 4.2194,
+      "rmd_per_1m_balance_usd": 42194,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 77,
+      "irs_uniform_lifetime_divisor": 22.9,
+      "required_distribution_pct": 4.3668,
+      "rmd_per_1m_balance_usd": 43668,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 78,
+      "irs_uniform_lifetime_divisor": 22.0,
+      "required_distribution_pct": 4.5455,
+      "rmd_per_1m_balance_usd": 45455,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 79,
+      "irs_uniform_lifetime_divisor": 21.1,
+      "required_distribution_pct": 4.7393,
+      "rmd_per_1m_balance_usd": 47393,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 80,
+      "irs_uniform_lifetime_divisor": 20.2,
+      "required_distribution_pct": 4.9505,
+      "rmd_per_1m_balance_usd": 49505,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 81,
+      "irs_uniform_lifetime_divisor": 19.4,
+      "required_distribution_pct": 5.1546,
+      "rmd_per_1m_balance_usd": 51546,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 82,
+      "irs_uniform_lifetime_divisor": 18.5,
+      "required_distribution_pct": 5.4054,
+      "rmd_per_1m_balance_usd": 54054,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 83,
+      "irs_uniform_lifetime_divisor": 17.7,
+      "required_distribution_pct": 5.6497,
+      "rmd_per_1m_balance_usd": 56497,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 84,
+      "irs_uniform_lifetime_divisor": 16.8,
+      "required_distribution_pct": 5.9524,
+      "rmd_per_1m_balance_usd": 59524,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 85,
+      "irs_uniform_lifetime_divisor": 16.0,
+      "required_distribution_pct": 6.25,
+      "rmd_per_1m_balance_usd": 62500,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 86,
+      "irs_uniform_lifetime_divisor": 15.2,
+      "required_distribution_pct": 6.5789,
+      "rmd_per_1m_balance_usd": 65789,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 87,
+      "irs_uniform_lifetime_divisor": 14.4,
+      "required_distribution_pct": 6.9444,
+      "rmd_per_1m_balance_usd": 69444,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 88,
+      "irs_uniform_lifetime_divisor": 13.7,
+      "required_distribution_pct": 7.2993,
+      "rmd_per_1m_balance_usd": 72993,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 89,
+      "irs_uniform_lifetime_divisor": 12.9,
+      "required_distribution_pct": 7.7519,
+      "rmd_per_1m_balance_usd": 77519,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 90,
+      "irs_uniform_lifetime_divisor": 12.2,
+      "required_distribution_pct": 8.1967,
+      "rmd_per_1m_balance_usd": 81967,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 91,
+      "irs_uniform_lifetime_divisor": 11.5,
+      "required_distribution_pct": 8.6957,
+      "rmd_per_1m_balance_usd": 86957,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 92,
+      "irs_uniform_lifetime_divisor": 10.8,
+      "required_distribution_pct": 9.2593,
+      "rmd_per_1m_balance_usd": 92593,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 93,
+      "irs_uniform_lifetime_divisor": 10.1,
+      "required_distribution_pct": 9.901,
+      "rmd_per_1m_balance_usd": 99010,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 94,
+      "irs_uniform_lifetime_divisor": 9.5,
+      "required_distribution_pct": 10.5263,
+      "rmd_per_1m_balance_usd": 105263,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 95,
+      "irs_uniform_lifetime_divisor": 8.9,
+      "required_distribution_pct": 11.236,
+      "rmd_per_1m_balance_usd": 112360,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 96,
+      "irs_uniform_lifetime_divisor": 8.4,
+      "required_distribution_pct": 11.9048,
+      "rmd_per_1m_balance_usd": 119048,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 97,
+      "irs_uniform_lifetime_divisor": 7.8,
+      "required_distribution_pct": 12.8205,
+      "rmd_per_1m_balance_usd": 128205,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 98,
+      "irs_uniform_lifetime_divisor": 7.3,
+      "required_distribution_pct": 13.6986,
+      "rmd_per_1m_balance_usd": 136986,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 99,
+      "irs_uniform_lifetime_divisor": 6.8,
+      "required_distribution_pct": 14.7059,
+      "rmd_per_1m_balance_usd": 147059,
+      "secure2_milestone": ""
+    },
+    {
+      "age": 100,
+      "irs_uniform_lifetime_divisor": 6.4,
+      "required_distribution_pct": 15.625,
+      "rmd_per_1m_balance_usd": 156250,
+      "secure2_milestone": ""
+    }
+  ]
+}

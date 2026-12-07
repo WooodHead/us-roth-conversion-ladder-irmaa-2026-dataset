@@ -1,0 +1,7 @@
+year,tier,label,single_magi_min_usd,single_magi_max_usd,mfj_magi_min_usd,mfj_magi_max_usd,part_b_base_monthly_usd,part_b_monthly_surcharge_usd,part_b_total_monthly_usd,part_d_monthly_surcharge_usd,combined_monthly_surcharge_per_person_usd,annual_surcharge_per_person_usd,annual_surcharge_mfj_couple_usd
+2026,0,Standard (No IRMAA),0,109000,0,218000,202.9,0.0,202.9,0.0,0.0,0,0
+2026,1,Tier 1,109000,137000,218000,274000,202.9,81.2,284.1,14.5,95.7,1148,2296
+2026,2,Tier 2,137000,171000,274000,342000,202.9,202.9,405.8,37.5,240.4,2885,5770
+2026,3,Tier 3,171000,205000,342000,410000,202.9,324.6,527.5,60.4,385.0,4620,9240
+2026,4,Tier 4,205000,500000,410000,750000,202.9,446.3,649.2,83.3,529.6,6355,12710
+2026,5,Tier 5,500000,,750000,,202.9,487.0,689.9,91.0,578.0,6936,13872
